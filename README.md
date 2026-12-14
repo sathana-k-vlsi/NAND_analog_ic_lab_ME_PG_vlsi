@@ -67,6 +67,7 @@ Net list and Run in the simulation window to start the Simulation.
 When simulation finishes, the transient automatically will be popped up along file. 
 
 ## WAVEFORM:
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/3e30aebb-5a81-4d27-9694-a5da6131678f" />
 
 ## RESULT :
 CMOS NAND gate designed and verified using transient and OP analysis.
